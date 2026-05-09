@@ -1,0 +1,69 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+    margin: 0;                      /* loại bỏ margin mặc định */
+    display: flex;                  /* sử dụng flexbox */
+    justify-content: center;        /* căn giữa ngang */
+    align-items: center;    
+    
+    text-align: center;/* căn giữa dọc */
+
+    background-image: url(img/background.avif);
+    background-repeat: no-repeat;
+    background-size: cover;       /* phủ kín màn hình */
+    background-position: center;  /* căn giữa */
+    /* căn giữa toàn màn hình */
+}
+
+
+/* Khung chữ nhật ngoài */
+.main {
+    
+    width: 300px;
+    margin: 100px auto;           /* căn giữa ngang + cách trên */
+    padding: 20px;                   /* khoảng cách bên trong */
+    background: rgba(255, 255, 255, 0.814);
+    border: 2px solid #33333351;      /* viền khung */
+    border-radius: 10px;         /* bo góc */
+    box-shadow: 0 4px 15px rgba(3, 16, 11, 0.511); /* đổ bóng */
+
+    
+
+}
+
+input[type="text"], input[type="password"] {
+    padding: 5px;
+    margin: 10px 0;
+    border: 1px solid #fe717171;
+    border-radius: 5px;
+}
+
+input[type="submit"] {
+    padding: 10px 20px;
+    margin: 0px 0;     
+    /* background-color: #dcb57c; */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+
+    background: linear-gradient(45deg, #ff416c, #ba2c04);
+
+    transition: 300ms;
+
+    /* inline-size: 50%; */
+}
+
+.logo {
+
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+
+    margin: 0 auto 10px;
+    display: block;
+
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    
+}
